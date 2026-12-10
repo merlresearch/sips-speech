@@ -13,13 +13,13 @@ This repository contains the reference code for **SIPS: Stochastic Interpolant P
 
 If you use this repository, please cite:
 
-Julius Richter, Yoshiki Masuyama, Christoph Boeddeker, Takahiro Edo, Gordon Wichern, and Jonathan Le Roux. "Predictive-Generative Drift Decomposition for Speech Enhancement and Separation." arXiv preprint arXiv:2605.06189 (2026).
+Julius Richter, Yoshiki Masuyama, Christoph Boeddeker, Takahiro Edo, Gordon Wichern, and Jonathan Le Roux. "Predictive-Generative Drift Decomposition for Speech Enhancement and Separation." Advances in Neural Information Processing Systems (NeurIPS), 2026.
 
 ```bibtex
-@article{richter2026predictive,
+@inproceedings{richter2026predictive,
   title   = {Predictive-Generative Drift Decomposition for Speech Enhancement and Separation},
   author  = {Richter, Julius and Masuyama, Yoshiki and Boeddeker, Christoph and Edo, Takahiro and Wichern, Gordon and {Le Roux}, Jonathan},
-  journal = {arXiv preprint arXiv:2605.06189},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
   year    = {2026}
 }
 ```

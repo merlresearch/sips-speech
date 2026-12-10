@@ -1258,13 +1258,13 @@ class NCSNppPredictor(torch.nn.Module):
         window = self._get_window(spec)
         return torch.istft(spec, **{**self.istft_kwargs, "window": window, "length": length})
 
-    def spec_fwd(self, spec, spec_factor=0.15, spec_abs_exponent=0.5):
+    def spec_fwd(self, spec, spec_factor=0.33, spec_abs_exponent=0.5):
         if spec_abs_exponent != 1:
             e = spec_abs_exponent
             spec = spec.abs()**e * torch.exp(1j * spec.angle())
         return spec * spec_factor
 
-    def spec_back(self, spec, spec_factor=0.15, spec_abs_exponent=0.5):
+    def spec_back(self, spec, spec_factor=0.33, spec_abs_exponent=0.5):
         spec = spec / spec_factor
         if spec_abs_exponent != 1:
             e = spec_abs_exponent
